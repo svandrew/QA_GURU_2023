@@ -1,6 +1,6 @@
 package headFirstJava;
 
-class Dog extends Animal{
+class Dog extends Animal1 {
     int size;
     String breed;
     String name;

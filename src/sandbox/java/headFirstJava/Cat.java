@@ -1,6 +1,6 @@
 package headFirstJava;
 
-public class Cat extends Animal {
+public class Cat extends Animal1 {
 
     protected int age;
     protected int name;

@@ -5,23 +5,23 @@ import java.util.List;
 
 public class Test4 {
 
-    public static void callSound(Animal animal) {
+    public static void callSound(Animal1 animal) {
         animal.makeSound();
     }
 
     public static void main(String[] args) {
 
-        Animal cat1 = new Cat();
+        Animal1 cat1 = new Cat();
 //        cat1.play();
 //        System.out.println(cat1.getId());
 //        cat1.jump();
 //        cat1.age = 10;
         callSound(cat1);
 
-        Animal dog1 = new Dog();
+        Animal1 dog1 = new Dog();
         callSound(dog1);
 
-        List<Animal> animals = new ArrayList<>();
+        List<Animal1> animals = new ArrayList<>();
         animals.add(new Cat());
         animals.add(new Dog());
 

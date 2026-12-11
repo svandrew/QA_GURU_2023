@@ -32,7 +32,7 @@ public class Test1 {
         System.out.println("c= "+ c);
         System.out.println("d= "+ d);
 
-        int [] arr = {1,2,4,5,6,6,89};
+        int [] arr = {1,2,'6',5,6,6,89};
 
         for (int i=0; i<arr.length; i++){
             System.out.print(" " + arr[i]);
